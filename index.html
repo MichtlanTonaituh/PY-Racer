@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pyongyang Racer - MT413 Archive</title>
+    <style>
+        body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #000; }
+        #ruffle { width: 100vw; height: 100vh; }
+    </style>
+</head>
+<body>
+    <div id="ruffle"></div>
+    <script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
+    <script>
+        window.RufflePlayer = window.RufflePlayer || {};
+        window.addEventListener("load", (event) => {
+            const ruffle = window.RufflePlayer.newest();
+            const player = ruffle.createPlayer();
+            const container = document.getElementById("ruffle");
+            container.appendChild(player);
+            // Points to the SWF in the same GitHub folder
+            player.load("PyongyangRacer.swf"); 
+        });
+    </script>
+</body>
+</html>
